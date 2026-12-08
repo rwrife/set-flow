@@ -1,5 +1,6 @@
 # macOS
 .DS_Store
+.worktrees/
 
 # Python helper-script bytecode
 __pycache__/
